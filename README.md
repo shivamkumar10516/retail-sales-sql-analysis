@@ -20,3 +20,4 @@
 
 ## Next
 Power BI dashboard.
+building dashboard 2nd day 
